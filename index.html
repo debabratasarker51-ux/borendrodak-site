@@ -1,291 +1,131 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="bn">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BorendroDak Health & Welfare Foundation</title>
-  <meta name="description" content="BorendroDak Health & Welfare Foundation — a community-first foundation supporting health, welfare, emergency medicine, blood support, and patient coordination." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>বরেন্দ্রডাক হেলথ্ সার্ভিস — Borendrodak Health Service, Rajshahi</title>
+<meta name="description" content="বরেন্দ্রডাক হেলথ্ সার্ভিস — রাজশাহী শহর ও আশেপাশের এলাকার জন্য Patient Transport, Telemedicine, BloodLink, MediLink ও Home Care। হটলাইন / WhatsApp: 01353278161">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.jpg">
 </head>
 <body>
-  <!-- Accessibility: allow keyboard users to jump to content -->
-  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
 
-  <header class="site-header">
-    <div class="container">
-      <nav class="nav" aria-label="Primary">
-        <a class="brand" href="index.html" aria-label="BorendroDak Foundation Home">
-          <span class="brand-mark" aria-hidden="true">
-            <img src="logo.png" alt="" />
-          </span>
-          <span class="brand-name">
-            <strong data-i18n="brand.title">BorendroDak Foundation</strong>
-            <span data-i18n="brand.subtitle">Health & Welfare • Rajshahi</span>
-          </span>
-        </a>
-
-        <div class="nav-links" aria-label="Site">
-          <a href="index.html" data-i18n="nav.home">Home</a>
-          <a href="about.html" data-i18n="nav.about">About</a>
-          <a href="programs.html" data-i18n="nav.programs">Programs</a>
-          <a href="activities.html" data-i18n="nav.activities">Activities</a>
-          <a href="volunteer.html" data-i18n="nav.volunteer">Volunteer</a>
-          <a href="donate.html" data-i18n="nav.donate">Donate</a>
-          <a href="contact.html" data-i18n="nav.contact">Contact</a>
-        </div>
-
-        <div class="nav-cta">
-          <div class="lang-switch" aria-label="Language" data-i18n-aria="lang.label">
-            <button class="lang-btn" type="button" data-lang-btn="en" aria-pressed="true">EN</button>
-            <button class="lang-btn" type="button" data-lang-btn="bn" aria-pressed="false">বাংলা</button>
-          </div>
-          <a class="btn btn-outline" href="volunteer.html" data-i18n="cta.volunteer">Join as Volunteer</a>
-          <a class="btn btn-primary" href="donate.html" data-i18n="cta.donate">Donate</a>
-          <button class="hamburger" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobilePanel" aria-label="Open menu">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-      </nav>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <img class="logo" src="logo.jpg" alt="বরেন্দ্রডাক হেলথ্ সার্ভিস লোগো">
+    <div>
+      <h1>বরেন্দ্রডাক হেলথ্ সার্ভিস</h1>
+      <p class="tagline">Borendrodak Health Service — Rajshahi</p>
     </div>
+    <a class="call-btn" href="tel:01353278161">📞 01353278161</a>
+  </div>
+  <nav class="wrap">
+    <a href="index.html" class="active">হোম</a>
+    <a href="services.html">সেবাসমূহ</a>
+    <a href="home-care.html">Home Care</a>
+    <a href="team.html">সেবা দল</a>
+    <a href="doctors.html">ডাক্তার</a>
+    <a href="patients.html">রোগীর রিপোর্ট</a>
+    <a href="contact.html">যোগাযোগ</a>
+    <a href="shop.html">শপ</a>
+  </nav>
+</header>
 
-    <!-- Mobile menu panel -->
-    <div class="mobile-panel" id="mobilePanel" data-mobile-panel data-open="false">
-      <div class="container">
-        <div class="lang-switch" aria-label="Language" data-i18n-aria="lang.label" style="margin: 6px 0 12px;">
-          <button class="lang-btn" type="button" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button class="lang-btn" type="button" data-lang-btn="bn" aria-pressed="false">বাংলা</button>
-        </div>
-        <a href="index.html"><span data-i18n="nav.home">Home</span> <span aria-hidden="true">›</span></a>
-        <a href="about.html"><span data-i18n="nav.about">About</span> <span aria-hidden="true">›</span></a>
-        <a href="programs.html"><span data-i18n="nav.programs">Programs</span> <span aria-hidden="true">›</span></a>
-        <a href="activities.html"><span data-i18n="nav.activities">Activities</span> <span aria-hidden="true">›</span></a>
-        <a href="volunteer.html"><span data-i18n="nav.volunteer">Volunteer</span> <span aria-hidden="true">›</span></a>
-        <a href="donate.html"><span data-i18n="nav.donate">Donate</span> <span aria-hidden="true">›</span></a>
-        <a href="contact.html"><span data-i18n="nav.contact">Contact</span> <span aria-hidden="true">›</span></a>
-        <div class="mobile-actions">
-          <a class="btn btn-outline" href="tel:+8801353988955" data-i18n="m.call">Call</a>
-          <a class="btn btn-primary" href="donate.html" data-i18n="m.donate">Donate</a>
-        </div>
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h2>রাজশাহী শহর ও আশেপাশের এলাকার মানুষের জন্য<br>সমন্বিত, সম্প্রদায়ভিত্তিক স্বাস্থ্যসেবা সহায়তা</h2>
+      <p>হাসপাতালে যাতায়াত, ঘরে বসে চিকিৎসকের পরামর্শ, রক্তদাতা সমন্বয়, প্রেসক্রিপশন অনুযায়ী ওষুধ সরবরাহ এবং বাড়িতে যত্ন — সব এক জায়গায়।</p>
+      <div class="hero-btns">
+        <a class="btn primary" href="https://wa.me/8801353278161" target="_blank" rel="noopener">WhatsApp-এ মেসেজ করুন</a>
+        <a class="btn outline" href="tel:01353278161">হটলাইন: 01353278161</a>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main id="main">
-    <!-- HOME: Hero (trust-first, donation-ready) -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="reveal" data-reveal>
-          <span class="eyebrow"><i aria-hidden="true"></i> <span data-i18n="home.eyebrow">Community-first support</span></span>
-          <h1 data-i18n="home.h1">Trusted health & welfare support—when families need it most.</h1>
-          <p data-i18n="home.lead">
-            BorendroDak Health & Welfare Foundation helps patients and families with coordination for
-            doctor appointments, emergency medicine, blood support, and welfare assistance—through one simple hotline.
-          </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="donate.html" data-i18n="home.btn.donate">Donate now</a>
-            <a class="btn btn-outline" href="programs.html" data-i18n="home.btn.programs">Explore programs</a>
-            <a class="btn btn-ghost" href="contact.html" data-i18n="home.btn.contact">Get help / Contact</a>
-          </div>
-          <div class="trust-row" aria-label="Trust indicators">
-            <span class="trust-pill"><b data-i18n="home.trust.hotline">Hotline:</b> 01353-988955</span>
-            <span class="trust-pill"><b data-i18n="home.trust.location">Location:</b> <span data-i18n="home.trust.locationVal">Rajshahi</span></span>
-            <span class="trust-pill"><b data-i18n="home.trust.response">Response:</b> <span data-i18n="home.trust.responseVal">Fast coordination</span></span>
-          </div>
-        </div>
+  <section class="wrap section poster-section">
+    <img class="poster" src="assets/poster-general.webp" alt="বরেন্দ্রডাক হেলথ্ সার্ভিস — পাঁচটি সেবার পোস্টার">
+  </section>
 
-        <aside class="hero-card reveal" data-reveal aria-label="Emergency support card">
-          <div class="top">
-            <h3 data-i18n="home.emergency.title">Emergency support</h3>
-            <p data-i18n="home.emergency.subtitle">One number for hotline + WhatsApp coordination.</p>
-          </div>
-
-          <div class="hotline">
-            <div class="icon" aria-hidden="true">📞</div>
-            <div class="meta">
-              <small data-i18n="home.emergency.label">Hotline / WhatsApp</small>
-              <strong>01353-988955</strong>
-            </div>
-          </div>
-
-          <div class="hotline-actions">
-            <a class="btn btn-primary mini" href="tel:+8801353988955" data-i18n="home.emergency.call">Call now</a>
-            <a class="btn btn-outline mini" href="https://wa.me/8801353988955" target="_blank" rel="noopener noreferrer" data-i18n="home.emergency.wa">WhatsApp</a>
-          </div>
-
-          <ul class="list" aria-label="Quick services">
-            <li>
-              <div class="b" aria-hidden="true">🩺</div>
-              <div class="t"><b data-i18n="home.qs.title1">Doctor appointment</b><span data-i18n="home.qs.desc1">Specialist & general guidance</span></div>
-            </li>
-            <li>
-              <div class="b" aria-hidden="true">💊</div>
-              <div class="t"><b data-i18n="home.qs.title2">Emergency medicine</b><span data-i18n="home.qs.desc2">Support for hard-to-find medicines</span></div>
-            </li>
-            <li>
-              <div class="b" aria-hidden="true">🩸</div>
-              <div class="t"><b data-i18n="home.qs.title3">Blood support</b><span data-i18n="home.qs.desc3">Donor & blood bank coordination</span></div>
-            </li>
-            <li>
-              <div class="b" aria-hidden="true">🚑</div>
-              <div class="t"><b data-i18n="home.qs.title4">Emergency transport</b><span data-i18n="home.qs.desc4">Patient transport coordination</span></div>
-            </li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Impact cards -->
-    <section class="section section--tight">
-      <div class="container">
-        <div class="kicker reveal" data-reveal>
-          <div>
-            <h2 data-i18n="home.impact.h2">Our impact areas</h2>
-            <p data-i18n="home.impact.p">Clear programs help donors understand where support goes—health, welfare, and emergency response.</p>
-          </div>
-          <a class="btn btn-outline" href="programs.html" data-i18n="home.impact.btn">View all programs</a>
-        </div>
-
-        <div class="cards">
-          <article class="card reveal" data-reveal>
-            <div class="icon" aria-hidden="true">🩺</div>
-            <h3 data-i18n="home.impact.c1.h3">Medical support</h3>
-            <p data-i18n="home.impact.c1.p">Appointment coordination, telemedicine support, and guidance to reach the right care faster.</p>
-            <div class="meta" data-i18n="home.impact.c1.meta">Focus: patient navigation</div>
-          </article>
-          <article class="card reveal" data-reveal>
-            <div class="icon" aria-hidden="true">🤝</div>
-            <h3 data-i18n="home.impact.c2.h3">Welfare assistance</h3>
-            <p data-i18n="home.impact.c2.p">Community welfare support for families in crisis—coordination and follow-up, with dignity.</p>
-            <div class="meta" data-i18n="home.impact.c2.meta">Focus: family support</div>
-          </article>
-          <article class="card reveal" data-reveal>
-            <div class="icon" aria-hidden="true">🩸</div>
-            <h3 data-i18n="home.impact.c3.h3">Blood donation network</h3>
-            <p data-i18n="home.impact.c3.p">Connecting donors, blood banks, and urgent patient needs—especially during emergency requests.</p>
-            <div class="meta" data-i18n="home.impact.c3.meta">Focus: emergency response</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Statistics -->
-    <section class="section section--soft">
-      <div class="container">
-        <div class="kicker reveal" data-reveal>
-          <div>
-            <h2 data-i18n="home.stats.h2">Transparency & progress</h2>
-            <p data-i18n="home.stats.p">Numbers help build trust. These can be updated anytime as the foundation grows.</p>
-          </div>
-        </div>
-
-        <div class="stats">
-          <div class="stat reveal" data-reveal><b>24/7</b><span data-i18n="home.stats.s1">Coordination mindset</span></div>
-          <div class="stat reveal" data-reveal><b>6+</b><span data-i18n="home.stats.s2">Core service lines</span></div>
-          <div class="stat reveal" data-reveal><b>1</b><span data-i18n="home.stats.s3">Hotline for support</span></div>
-          <div class="stat reveal" data-reveal><b data-i18n="home.trust.locationVal">Rajshahi</b><span data-i18n="home.stats.s4">Community base</span></div>
-        </div>
-        <p class="note reveal" data-reveal>
-          <span data-i18n="home.stats.note">Note: Replace the stats with real counts (patients supported, donors connected, transports coordinated) for maximum credibility.</span>
-        </p>
-      </div>
-    </section>
-
-    <!-- Recent activities -->
-    <section class="section" id="activities">
-      <div class="container">
-        <div class="kicker reveal" data-reveal>
-          <div>
-            <h2 data-i18n="home.recent.h2">Recent activities</h2>
-            <p data-i18n="home.recent.p">Updates show ongoing work and build confidence for donors and volunteers.</p>
-          </div>
-          <a class="btn btn-outline" href="activities.html" data-i18n="home.recent.btn">Go to activities</a>
-        </div>
-
-        <div class="activity-grid">
-          <article class="post reveal" data-reveal>
-            <div class="thumb" aria-hidden="true"></div>
-            <div class="body">
-              <span class="tag" data-i18n="home.recent.tag1">Health</span>
-              <h3 data-i18n="home.recent.h3_1">Patient appointment coordination drive</h3>
-              <p data-i18n="home.recent.p_1">Helping patients reach the right specialist and reduce delays through hotline guidance.</p>
-            </div>
-            <div class="foot"><span data-i18n="home.recent.foot1a">Rajshahi</span><span data-i18n="home.recent.foot1b">Updated recently</span></div>
-          </article>
-          <article class="post reveal" data-reveal>
-            <div class="thumb" aria-hidden="true"></div>
-            <div class="body">
-              <span class="tag" data-i18n="home.recent.tag2">Blood</span>
-              <h3 data-i18n="home.recent.h3_2">Emergency blood donor call</h3>
-              <p data-i18n="home.recent.p_2">Coordinating donors and blood banks quickly when urgent requests come in.</p>
-            </div>
-            <div class="foot"><span data-i18n="home.recent.foot2a">Coordination</span><span data-i18n="home.recent.foot2b">Ongoing</span></div>
-          </article>
-          <article class="post reveal" data-reveal>
-            <div class="thumb" aria-hidden="true"></div>
-            <div class="body">
-              <span class="tag" data-i18n="home.recent.tag3">Welfare</span>
-              <h3 data-i18n="home.recent.h3_3">Family welfare follow-up</h3>
-              <p data-i18n="home.recent.p_3">Guidance and support to families during hardship, with privacy and dignity.</p>
-            </div>
-            <div class="foot"><span data-i18n="home.recent.foot3a">Community</span><span data-i18n="home.recent.foot3b">Monthly</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Donation CTA -->
-    <section class="section section--tight">
-      <div class="container">
-        <div class="cta reveal" data-reveal>
-          <h3 data-i18n="home.dcta.h3">Your donation makes support possible</h3>
-          <p data-i18n="home.dcta.p">
-            Donations help us respond faster and assist more families. We prioritize transparency and responsible coordination.
-            Visit the Donate page for bKash, Nagad, and Bank details.
-          </p>
-          <div class="row">
-            <a class="btn btn-primary" href="donate.html" data-i18n="home.dcta.b1">Donate</a>
-            <a class="btn btn-outline" href="volunteer.html" data-i18n="home.dcta.b2">Become a volunteer</a>
-            <a class="btn btn-outline" href="contact.html" data-i18n="home.dcta.b3">Need help?</a>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h4 data-i18n="footer.title">BorendroDak Health & Welfare Foundation</h4>
-          <p class="muted" data-i18n="footer.about">A community-first foundation supporting health coordination, welfare assistance, and emergency response in Rajshahi.</p>
-        </div>
-        <div>
-          <h4 data-i18n="footer.contact">Contact</h4>
-          <p><a href="tel:+8801353988955">Hotline: +880 1353-988955</a></p>
-          <p><a href="mailto:help@borendrodak.org">help@borendrodak.org</a></p>
-          <p class="muted">Court Station, Rajpara, Rajshahi</p>
-        </div>
-        <div>
-          <h4 data-i18n="footer.quick">Quick links</h4>
-          <p><a href="donate.html" data-i18n="footer.link.donate">Donate</a></p>
-          <p><a href="volunteer.html" data-i18n="footer.link.volunteer">Volunteer</a></p>
-          <p><a href="activities.html" data-i18n="footer.link.activities">Activities</a></p>
-        </div>
-      </div>
-      <div class="fine">
-        <span>© <span id="year"></span> BorendroDak Foundation</span>
-        <span class="muted" data-i18n="footer.fine">Built with care • Minimal & trustworthy design</span>
-      </div>
+  <section class="wrap section">
+    <h2>আমাদের সেবাসমূহ</h2>
+    <div class="cards">
+      <article class="card transport">
+        <h3>Patient Transport</h3>
+        <p class="bn">রোগী পরিবহন সেবা, রাজশাহী</p>
+        <p>হাসপাতালে যাতায়াত, এক হাসপাতাল থেকে অন্য হাসপাতালে স্থানান্তর, ছুটির পর বাড়ি ফেরা। Toyota Probox।</p>
+        <p class="price">নির্দেশক ভাড়া ৳৫০০–৳১,০০০ — চূড়ান্ত ভাড়া নয়, <strong>To be confirmed</strong>।</p>
+        <p><a href="services.html#transport">বিস্তারিত →</a></p>
+      </article>
+      <article class="card telemedicine">
+        <h3>Telemedicine</h3>
+        <p class="bn">ঘরে বসেই চিকিৎসকের পরামর্শ</p>
+        <p>ভিডিও / অডিও পরামর্শ, পরীক্ষার পরামর্শ ও ফলো-আপ।</p>
+        <p class="price">পরামর্শ ফি: <strong>৳৯৯</strong> — availability-based, 24/7।</p>
+        <p><a href="services.html#telemedicine">বিস্তারিত →</a></p>
+      </article>
+      <article class="card bloodlink">
+        <h3>BloodLink</h3>
+        <p class="bn">রক্ত সহায়তা ও সমন্বয় সেবা</p>
+        <p>জরুরি প্রয়োজনে স্বেচ্ছাসেবী রক্তদাতা খোঁজা ও সমন্বয়। রক্ত পরীক্ষা, সংরক্ষণ বা ট্রান্সফিউশন হাসপাতাল / ব্লাড ব্যাংকের নিয়মে হয়।</p>
+        <p><a href="services.html#bloodlink">বিস্তারিত →</a></p>
+      </article>
+      <article class="card medilink">
+        <h3>MediLink</h3>
+        <p class="bn">ওষুধ আপনার দোরগোড়ায়</p>
+        <p>প্রেসক্রিপশন অনুযায়ী ওষুধ সংগ্রহ করে বাড়ি বা হাসপাতালে ডেলিভারি।</p>
+        <p><a href="services.html#medilink">বিস্তারিত →</a></p>
+      </article>
+      <article class="card homecare">
+        <h3>Home Care</h3>
+        <p class="bn">হাসপাতালের মানের যত্ন — এবার আপনার ঘরে</p>
+        <p>প্রশিক্ষিত নার্সিং, ড্রেসিং, IV / স্যালাইন, অপারেশন-পরবর্তী যত্ন, নমুনা সংগ্রহ ও ফিজিওথেরাপি।</p>
+        <p><a href="home-care.html">বিস্তারিত →</a></p>
+      </article>
     </div>
-  </footer>
+  </section>
 
-  <script src="script.js"></script>
-  <script>
-    // Keep the footer year current.
-    document.getElementById("year").textContent = String(new Date().getFullYear());
-  </script>
+  <section class="wrap section">
+    <h2>কীভাবে বুক করবেন</h2>
+    <ol class="steps">
+      <li><strong>WhatsApp-এ knock করুন</strong> — 01353278161 নম্বরে কী সেবা লাগবে জানান।</li>
+      <li><strong>Triage</strong> — আমরা বুঝে নেব কোন সেবা দরকার, জরুরি হলে হাসপাতালে যেতে বলব।</li>
+      <li><strong>Booking</strong> — সময় ও ঠিকানা ঠিক করে বুকিং করা হবে।</li>
+      <li><strong>সেবা</strong> — নির্ধারিত সময়ে সেবা দেওয়া হবে।</li>
+      <li><strong>Payment</strong> — রসিদসহ পেমেন্ট। চূড়ান্ত ভাড়া / চার্জ বুকিংয়ের সময় জানানো হবে।</li>
+    </ol>
+    <p>প্রত্যেক রোগীর জন্য একটি করে রিপোর্ট করা হয় — WhatsApp knock থেকে সেবা শেষ পর্যন্ত। <a href="patients.html">রোগীর রিপোর্ট দেখুন →</a></p>
+  </section>
+
+  <section class="wrap section">
+    <div class="shop-banner">
+      <div>
+        <h2>মেডিকেল ইকুইপমেন্ট শপ</h2>
+        <p>ক্যাথেটার সেট, ড্রেসিং সেট, ব্যান্ডেজ, ট্রাকশন সেট, গ্লুকোজ মিটার কিট, নিউমেটিক বেড — ৯টি পণ্য। দাম To be confirmed।</p>
+      </div>
+      <a class="btn primary" href="shop.html">শপ দেখুন →</a>
+    </div>
+  </section>
+
+  <section class="wrap section">
+    <h2>সেবা দল ও ডাক্তারগণ</h2>
+    <p>আমাদের সেবা দলের ১২টি নির্দিষ্ট ভূমিকা আছে — <a href="team.html">কে কী করবে, দেখুন →</a></p>
+    <p>Telemedicine-এর ডাক্তারগণ এখন Roster Candidate — To be confirmed। <a href="doctors.html">ডাক্তারদের তালিকা →</a></p>
+    <div class="photo-strip">
+      <a href="doctors.html"><img src="assets/dr-khairul-islam.jpg" alt="Dr. Md. Khairul Islam"></a>
+      <a href="doctors.html"><img src="assets/dr-shukanta-sarkar.jpg" alt="Dr. Shukanta Sarkar"></a>
+      <a href="doctors.html"><img src="assets/dr-anamika-pramanik.jpg" alt="Dr. Anamika Pramanik"></a>
+      <a href="doctors.html"><img src="assets/dr-ashikur-rahman-anik.jpg" alt="Dr. Md. Ashikur Rahman Anik"></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 বরেন্দ্রডাক হেলথ্ সার্ভিস — Borendrodak Health Service, Rajshahi। ওয়েবসাইট: borendrodak.org | হটলাইন / WhatsApp: 01353278161</p>
+    <p class="note">জরুরি অবস্থায় সরাসরি হাসপাতাল বা জরুরি সেবার সঙ্গে যোগাযোগ করুন।</p>
+  </div>
+</footer>
+
 </body>
 </html>
